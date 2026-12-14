@@ -1,0 +1,15 @@
+Attribution
+
+- DocAligner (DocCornerFastViTSA24): Copyright the DocAligner authors (DocsaidLab). Apache License 2.0.
+  https://github.com/DocsaidLab/DocAligner
+- UVDoc: Copyright (c) 2023 Tanguy MAGNE. MIT License. https://github.com/tanguymagne/UVDoc
+- DocShadow: Copyright (c) 2023 Nick Chen. MIT License. https://github.com/CXH-Research/DocShadow-SD7K
+- PaddleOCR PP-OCRv5 models: Copyright PaddlePaddle authors. Apache License 2.0.
+  https://github.com/PaddlePaddle/PaddleOCR
+- document-moire-detector: WUCHAN/document-moire-detector-ONNX, based on Jwalit/document-moire-detector.
+  Apache License 2.0. https://huggingface.co/WUCHAN/document-moire-detector-ONNX
+
+Changes: all models were converted to Core ML (FP16). DocShadow: bicubic resizes in the SPP module
+replaced by bilinear resizes. PP-OCRv5: inputs fixed in size; BatchNorm folded.
+
+Made by Bright.
